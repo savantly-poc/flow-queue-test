@@ -1,0 +1,4 @@
+{"tracker":"github","epicLabel":"flow:epic","requireEpic":false,
+ "tiers":{"0":["docs/**","*.md"],"2":[".github/**"]},
+ "hotFiles":[],"leaseHours":24,"lanesPerBatch":3,
+ "verify":{"mode":"queue","fast":"node --test","full":"node --test"}}
